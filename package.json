@@ -1,0 +1,14 @@
+{
+  "name": "sistema-pqrs",
+  "version": "1.0.0",
+  "description": "API REST para sistema de PQRS (Peticiones, Quejas, Reclamos y Sugerencias)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
